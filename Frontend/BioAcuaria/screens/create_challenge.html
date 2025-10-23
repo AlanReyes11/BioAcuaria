@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear Reto | BioAcuaria</title>
+  <link rel="stylesheet" href="../css/create_challenge.css" />
+</head>
+<body>
+  <header>
+    <h1>📋 Crear Nuevo Reto</h1>
+    <button class="volver" onclick="window.location.href='./home.html'">🏠 Volver al inicio</button>
+  </header>
+
+  <main class="container">
+    <form id="formReto" class="form-card">
+      <div class="form-group">
+        <label for="titulo">Título del Reto</label>
+        <input type="text" id="titulo" placeholder="Ej. Identificar especies acuáticas" required />
+      </div>
+
+      <div class="form-group">
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" rows="4" placeholder="Describe el objetivo del reto..." required></textarea>
+      </div>
+
+      <!-- 🔹 Grupo asignado (solo lectura) -->
+      <div class="form-group">
+        <label for="grupoAsignado">Grupo asignado</label>
+        <input type="text" id="grupoAsignado" readonly />
+      </div>
+
+      <div class="form-group">
+        <label for="idSitio">ID del Sitio (opcional)</label>
+        <input type="text" id="idSitio" placeholder="Ej. sitio001" />
+      </div>
+
+      <div class="form-group">
+        <label for="fechaLimite">Fecha Límite</label>
+        <input type="date" id="fechaLimite" />
+      </div>
+
+      <button type="submit" class="btn-submit">Crear Reto</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>BioAcuaria © 2025</p>
+  </footer>
+
+  <script type="module" src="../js/create_challenge.js"></script>
+</body>
+</html>

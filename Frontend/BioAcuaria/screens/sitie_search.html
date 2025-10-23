@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Búsqueda de Sitios</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Buscar Sitios</h1>
+    <a href="home.html">Volver</a>
+  </header>
+
+  <main>
+    <input type="text" id="busqueda" placeholder="Buscar por nombre o ubicación..." />
+    <button id="btnBuscar">Buscar</button>
+
+    <div id="resultados"></div>
+  </main>
+
+  <script type="module">
+    import { apiRequest } from "./js/main.js";
+
+    document.getElementById("btnBuscar").addEventListener("click", async () => {
+      const query = document.getElementById("busqueda").value.trim();
+      if (!query) return alert("Escribe algo para buscar");
+
+      try {
+        const sitios = await apiRequest(`site?query=${query}`);
+        const cont = document.getElementById("resultados");
+
+        if (sitios.length === 0) {
+          cont.innerHTML = "<p>No se encontraron sitios.</p>";
+          return;
+        }
+
+        cont.innerHTML = sitios
+          .map(
+            (s) => `
+            <div class="site-card">
+              <h3>${s.nombre}</h3>
+              <p>${s.ubicacion}</p>
+              <a href="site-detail.html?id=${s.id}">Ver más</a>
+            </div>
+          `
+          )
+          .join("");
+      } catch (err) {
+        console.error("Error al buscar sitios:", err);
+      }
+    });
+  </script>
+</body>
+</html>

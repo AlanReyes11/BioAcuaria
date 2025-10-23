@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalles del Grupo | BioAcuaria</title>
+  <link rel="stylesheet" href="../css/style_groupdetail.css" />
+</head>
+<body>
+  <header>
+    <h1>Detalles del Grupo</h1>
+    <button onclick="window.location.href='./admin_groups.html'">Volver</button>
+  </header>
+
+  <main>
+    <!-- Información del grupo -->
+    <section class="group-info">
+      <h2>Información del grupo</h2>
+
+      <label>Nombre del grupo:</label>
+      <input type="text" id="nombreGrupo" placeholder="Cargando..." />
+
+      <label>Descripción del grupo:</label>
+      <input type="text" id="descripcionGrupo" placeholder="Cargando..." />
+
+      <button id="btnGuardarGrupo" class="btn success">Guardar cambios</button>
+    </section>
+
+    <hr>
+
+    <!-- Maestro asignado -->
+    <section class="maestro-section">
+      <h3>Maestro Asignado</h3>
+      <p id="maestroInfo">Cargando...</p>
+      <div class="maestro-actions">
+        <input type="email" id="correoMaestro" placeholder="Correo del maestro" />
+        <button id="btnAsignarMaestro" class="btn success">Asignar Maestro</button>
+        <!-- Botón de quitar se genera dinámicamente si el rol es Admin -->
+        <div id="maestroExtraActions"></div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- Alumnos del grupo -->
+    <section class="alumnos-section">
+      <h3>Alumnos del grupo</h3>
+      <ul id="listaAlumnos" class="lista-alumnos">
+        <li>Cargando alumnos...</li>
+      </ul>
+
+      <div class="alumno-actions">
+        <input type="email" id="correoAlumno" placeholder="Correo del alumno" />
+        <button id="btnAgregarAlumno" class="btn success">Agregar Alumno</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="../js/admin_group_detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrar Grupos</title>
+  <link rel="stylesheet" href="../css/style_admin.css">
+</head>
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <img src="../assets/logo.png" alt="Logo" class="logo">
+    </a>
+    <div class="header-actions">
+      <h1 class="header-title">Administración de Grupos</h1>
+      <a href="./dashboard_admin.html" class="btn primary">Ir al Dashboard</a>
+      <a href="./admin_users.html" class="btn primary">Ir a Usuarios</a>
+      <button id="logoutBtn" class="btn logout">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Grupos</h2>
+        <button id="openGroupFormBtn" class="btn primary">+ Agregar Grupo</button>
+      </div>
+      <div class="table-container">
+        <table id="groupsTable">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Descripción</th>
+              <th>Maestro</th>
+              <th>Correo Maestro</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Crear Grupo -->
+  <div id="groupModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Agregar Grupo</h3>
+      <form id="groupForm">
+        <input type="text" id="nombreGrupo" placeholder="Nombre del grupo" required>
+        <textarea id="descripcionGrupo" placeholder="Descripción" required></textarea>
+        <button type="submit" class="btn success">Guardar</button>
+        <button type="button" id="closeGroupModal" class="btn cancel">Cancelar</button>
+      </form>
+    </div>
+  </div>
+  <script>
+  function verGrupo(idGrupo) {
+    window.location.href = `./admin_group_detail.html?idGrupo=${idGrupo}`;
+  }
+  </script>
+  <script type="module" src="../js/admin_groups.js"></script>
+</body>
+</html>

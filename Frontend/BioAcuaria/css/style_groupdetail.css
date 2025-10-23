@@ -1,0 +1,119 @@
+/* Fondo general */
+body {
+  background: url("../assets/fondo.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal */
+main {
+  max-width: 700px;
+  margin: 60px auto;
+  background: rgba(0, 40, 70, 0.6);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Títulos */
+h1, h2, h3 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+/* Campos de texto */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border-radius: 8px;
+  border: 1px solid #b0c4de;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  font-size: 15px;
+}
+
+/* Botones principales */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #0056cc;
+  transform: scale(1.03);
+}
+
+/* Listas */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 4px solid #00aaff;
+}
+
+/* Etiquetas */
+label {
+  font-weight: bold;
+  color: #e0f0ff;
+}
+
+/* Botón volver o acciones */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.actions button {
+  flex: 1;
+  margin: 0 5px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  main {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+}
+
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 4px;
+}
+
+.btn.success {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn.danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn.danger:hover {
+  background-color: #b02a37;
+}

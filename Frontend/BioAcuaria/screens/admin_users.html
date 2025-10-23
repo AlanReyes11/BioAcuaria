@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrar Usuarios</title>
+  <link rel="stylesheet" href="../css/style_admin.css">
+</head>
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <img src="../assets/logo.png" alt="Logo" class="logo">
+    </a>
+    <h1 class="header-title">Gestión de Usuarios</h1>
+    <div class="header-actions">
+    <a href="./dashboard_admin.html" class="btn primary">Ir al Dashboard</a>
+      <a href="./admin_groups.html" class="btn primary">Ir a Grupos</a>
+      <button id="logoutBtn" class="btn logout">Cerrar sesión</button>
+  </div>
+      
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Usuarios Registrados</h2>
+        <button id="openUserFormBtn" class="btn primary">+ Agregar Usuario</button>
+      </div>
+      <div class="table-container">
+        <table id="usersTable">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Email</th>
+              <th>Rol</th>
+              <th>Fecha creación</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Crear Usuario -->
+  <div id="userModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Agregar Usuario</h3>
+      <form id="userForm">
+        <input type="text" id="name" placeholder="Nombre" required>
+        <input type="email" id="email" placeholder="Correo" required>
+        <input type="password" id="password" placeholder="Contraseña" required>
+        <select id="role" required>
+          <option value="">Selecciona un rol</option>
+          <option value="Admin">Admin</option>
+          <option value="Maestro">Maestro</option>
+        </select>
+        <button type="submit" class="btn success">Guardar</button>
+        <button type="button" id="closeUserModal" class="btn cancel">Cancelar</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="../js/admin_users.js"></script>
+</body>
+</html>

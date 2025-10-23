@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | BioAcuaria</title>
+  <link rel="stylesheet" href="../css/style_home.css" />
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <h1>🌿 BioAcuaria</h1>
+    </div>
+    <div class="header-right">
+      <span id="userName"></span>
+      <button class="logout" id="logoutBtn">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="acciones">
+      <button onclick="window.location.href='./sites.html'">🌊 Explorar Sitios</button>
+      <button onclick="window.location.href='./challenges.html'">📋 Mis Retos</button>
+      <button id="btnCrearReto" class="oculto" onclick="window.location.href='./create_challenge.html'">➕ Crear Reto</button>
+    </section>
+
+    <section class="dashboard">
+      <h2>📋 Retos Pendientes</h2>
+      <ul id="retosPendientes">
+        <li>Cargando...</li>
+      </ul>
+    </section>
+
+    <section class="ultimos-comentarios">
+      <h2>💬 Últimos Comentarios</h2>
+      <ul id="comentariosRecientes">
+        <li>Cargando...</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>BioAcuaria © 2025 - Explorando ecosistemas acuáticos</p>
+  </footer>
+
+  <script type="module" src="../js/home.js"></script>
+</body>
+</html>

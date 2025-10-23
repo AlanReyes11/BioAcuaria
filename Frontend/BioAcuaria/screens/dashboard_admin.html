@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Administrador</title>
+  <link rel="stylesheet" href="../css/dashboard_admin.css">
+</head>
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <img src="../assets/logo.png" alt="Logo" class="logo">
+    </a>
+    <h1 class="header-title">Dashboard Administrador</h1>
+    <button id="logoutBtn" class="btn logout">Cerrar sesión</button>
+  </header>
+
+  <main>
+    <section class="dashboard-widgets">
+      <div class="widget card">
+        <div class="widget-icon">
+            <img src="../assets/icons/userIcon.svg" alt="Usuarios" />
+        </div>
+        <div class="widget-info">
+          <h3>Usuarios</h3>
+          <p id="userCount">0</p>
+        </div>
+        <button class="btn primary" id="usersCardBtn">Gestionar Usuarios</button>
+      </div>
+
+      <div class="widget card">
+        <div class="widget-icon">
+            <img src="../assets/icons/groupsIcon.svg" alt="Grupos" />
+        </div>
+        <div class="widget-info">
+          <h3>Grupos</h3>
+          <p id="groupCount">0</p>
+        </div>
+        <button class="btn primary" id="groupsCardBtn">Gestionar Grupos</button>
+      </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+    
+  <script type="module" src="/Frontend/BioAcuaria/js/dashboard_admin.js"></script>
+
+</body>
+</html>
